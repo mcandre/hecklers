@@ -63,13 +63,17 @@
                         </div>
                         <div class="col-auto flex-shrink-1 min-w-0">
                             <div class="fw-bold mb-1 small">After</div>
-                            <video class="img-size img-fluid anime rounded m-0 d-block" width="480" height="364" aria-label="the same frog grimacing" controls>
+                            <video class="img-size img-fluid anime rounded m-0 d-block" width="480" height="364" aria-label="the same frog grimacing" autoplay muted playsinline>
                                 <source src="examples/kermy.mp4" type="video/mp4">
                                 Codecs unsupported
                             </video>
                         </div>
                     </div>
-                    <pre>reencode kermy.webp</pre>
+                    <pre>% reencode kermy.webp
+
+% ls
+kermy.mp4
+kermy.webp</pre>
                     <h1 id="resolution"><a class="header-anchor" href="#resolution">resolution</a></h1>
                     <pre>% resolution kermy.webp
 480x364</pre>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>hecklers: Guide</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&family=Play:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="pastel.css">
+    <link rel="stylesheet" href="auditorium.css">
+    <link rel="stylesheet" href="icons.css">
+</head>
+<body>
+    <div class="page-shell">
+        <aside id="toc-sidebar" class="toc-sidebar collapse">
+            <button class="sidebar-close" type="button" data-bs-toggle="collapse" data-bs-target="#toc-sidebar" aria-expanded="true" aria-controls="toc-sidebar" aria-label="Close Table of Contents">
+                <i class="bi bi-x"></i>
+            </button>
+            <div class="toc-sidebar-scrollbox">
+                <ul class="m-0" data-toc></ul>
+            </div>
+        </aside>
+        <div class="page-main">
+            <button class="sidebar-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#toc-sidebar" aria-expanded="false" aria-controls="toc-sidebar" aria-label="Toggle Table of Contents">
+                <i class="bi bi-list"></i>
+            </button>
+            <div class="px-4 pt-4">
+                <div class="text-center">
+                    <h1 id="logo"><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./">hecklers</a></h1>
+                    <p>
+                        <a href="install.html" class="me-2 text-nowrap"><i class="bi bi-lightning-charge me-1"></i>Install</a>
+                        <a href="guide.html" class="me-2 text-nowrap"><i class="bi bi-map-fill me-1"></i>Guide</a>
+                        <a href="https://github.com/mcandre/hecklers" class="me-2 text-nowrap"><i class="bi bi-github me-1"></i>GitHub</a>
+                    </p>
+                    <p><em>AV tools</em></p>
+                </div>
+            </div>
+            <div class="px-4 pt-2">
+                <div class="mx-auto w-75">
+                    <h1 id="guide"><a class="header-anchor" href="#guide">Guide</a></h1>
+                    <p>How to use hecklers.</p>
+                    <h2 id="man"><a class="header-anchor" href="#man">man pages</a></h2>
+                    <p><a href="mandoc/reencode.html"><i class="bi bi-journal-text me-1"></i>reencode</a></p>
+                    <p><a href="mandoc/resolution.html"><i class="bi bi-journal-text me-1"></i>resolution</a></p>
+                    <h1 id="about"><a class="header-anchor" href="#about">About</a></h1>
+                    <p>hecklers is a simple collection of tools for manipulating videos.</p>
+                    <ul>
+                        <li><code>reencode</code> - convert videos to portable formats</li>
+                        <li><code>resolution</code> - analyze videos</li>
+                    </ul>
+                    <h1 id="examples"><a class="header-anchor" href="#examples">Examples</a></h1>
+                    <p>Let's play with some videos.</p>
+                    <h1 id="reencode"><a class="header-anchor" href="#reencode">reencode</a></h1>
+                    <div class="row g-2 flex-nowrap mb-4">
+                        <div class="col-auto flex-shrink-1 min-w-0">
+                            <div class="fw-bold mb-1 small">Before</div>
+                            <img src="examples/kermy.webp" class="img-size img-fluid anime rounded m-0" alt="a frog grimacing" width="480" height="364" />
+                        </div>
+                        <div class="col-auto flex-shrink-1 min-w-0">
+                            <div class="fw-bold mb-1 small">After</div>
+                            <video class="img-size img-fluid anime rounded m-0 d-block" width="480" height="364" aria-label="the same frog grimacing" controls>
+                                <source src="examples/kermy.mp4" type="video/mp4">
+                                Codecs unsupported
+                            </video>
+                        </div>
+                    </div>
+                    <pre>reencode kermy.webp</pre>
+                    <h1 id="resolution"><a class="header-anchor" href="#resolution">resolution</a></h1>
+                    <pre>% resolution kermy.webp
+480x364</pre>
+                </div>
+            </div>
+            <footer id="footer" class="p-4 text-center mt-auto">
+                <p>
+                    <a href="https://bsky.app/profile/n4j33m.bsky.social"  data-bs-toggle="tooltip" data-bs-placement="top" title="Bluesky"><i class="bi bi-bluesky fs-4 me-1"></i></a>
+                    <a href="https://www.qrzcq.com/call/N4JMA" data-bs-toggle="tooltip" data-bs-placement="top" title="Ham"><i class="bi bi-broadcast fs-4"></i></a>
+                </p>
+                <p class="fst-italic">
+                    Copyright (c) Andrew Pennebaker. All rights reserved.
+                </p>
+            </footer>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery.toc@0.4.0/jquery.toc.min.js"></script>
+    <script src="toc.js"></script>
+    <script src="clipboard.js"></script>
+</body>
+</html>
